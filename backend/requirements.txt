@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+numpy
+Pillow
+scikit-learn
+python-dotenv
+gunicorn
